@@ -7,27 +7,20 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>🧲 Meme Love Calculator 🧲</h1>
-        <p>Enter names or zodiacs for a hilariously accurate compatibility score!</p>
-        <input type="text" id="name1" placeholder="Your Name or Zodiac (e.g., Aries)">
-        <input type="text" id="name2" placeholder="Partner's Name or Zodiac">
-        <button id="calculateBtn">Calculate Love!</button>
-        <div id="loading" class="loading">🔮 Summoning memes...</div>
-        <div id="result"></div>
-        <canvas id="memeCanvas" width="400" height="300"></canvas>
-        <button id="speakBtn" style="display:none;">🎤 Speak Result</button>
-        <button id="shareBtn" style="display:none;">📤 Share Link</button>
-        <div id="qr" class="qr" style="display:none;"></div>
-        <button id="toggleHistory">📜 View History</button>
-        <div id="history">
-            <h3>Past Calculations</h3>
-            <button id="clearHistoryBtn">🗑️ Clear All History</button>
-            <ul id="historyList"></ul>
-        </div>
-    </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
-    <script src="script.js"></script>
+<div class="container">
+    <h1>🧲 Meme Love Calculator 🧲</h1>
+    <p>Enter names and check your love compatibility 😄</p>
+
+    <input type="text" id="name1" placeholder="Your Name">
+    <input type="text" id="name2" placeholder="Partner Name">
+
+    <button id="calculateBtn">Calculate Love 💖</button>
+
+    <div id="loading" class="loading">🔮 Calculating...</div>
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>

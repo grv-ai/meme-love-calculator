@@ -8,60 +8,62 @@ body {
     place-items: center; 
     min-height: 100vh; 
 }
+
 .container { 
     max-width: 600px; 
+    width: 100%;
     background: rgba(255, 255, 255, 0.9); 
     padding: 20px; 
     border-radius: 15px; 
     box-shadow: 0 0 20px rgba(0,0,0,0.2); 
     text-align: center; 
 }
-input, select { 
+
+input { 
     padding: 10px; 
-    margin: 10px; 
+    margin: 10px 0; 
     border-radius: 5px; 
     border: 2px solid #ff69b4; 
+    width: 100%;
+    font-size: 1rem;
 }
+
 button { 
-    padding: 10px 20px; 
+    padding: 12px; 
     background: #ff69b4; 
     color: white; 
     border: none; 
     border-radius: 5px; 
     cursor: pointer; 
     transition: background 0.3s; 
+    width: 100%;
+    font-size: 1rem;
 }
+
 button:hover { 
     background: #ff1493; 
 }
+
 #result { 
     margin-top: 20px; 
-    font-size: 1.2em; 
+    font-size: 1.1rem; 
+    line-height: 1.5;
 }
-#memeCanvas { 
-    max-width: 100%; 
-    border-radius: 10px; 
-    margin-top: 10px; 
-}
-#history { 
-    margin-top: 20px; 
-    display: none; 
-}
-#history ul { 
-    list-style: none; 
-    padding: 0; 
-}
-#history li { 
-    background: #f0f0f0; 
-    margin: 5px 0; 
-    padding: 10px; 
-    border-radius: 5px; 
-}
+
 .loading { 
     display: none; 
-    font-size: 1.5em; 
+    font-size: 1.3rem; 
     color: #ff69b4; 
+    margin-top: 10px;
 }
-.qr { 
-    margin-top: 10px; 
+
+/* 📱 Mobile Friendly */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
 }
